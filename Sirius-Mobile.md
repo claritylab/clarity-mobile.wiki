@@ -9,4 +9,7 @@ The mobile app uses the [Cordova Capture](https://cordova.apache.org/docs/en/3.0
 ## Development
 To modify the mobile app, you must have the thrift compiler installed on your machine, as well as cordova. Once downloaded, you can use the cordova command line interface to build the native mobile apps based on the javascript code. The repo currently includes built projects for Android and iOS, but you must have the SDKs installed to rebuild them. 
 
-The app can be modified by changing the index.html and index.js files under the source/www/ folder.  Use the ``` cordova build <platform> ``` command when in the source folder to build the native app. 
+The app can be modified by changing the index.html and javascript files under the source/www/ folder.  Use the ``` cordova build <platform> ``` command when in the source folder to build the native app. 
+
+
+Written by Tim Wurman
