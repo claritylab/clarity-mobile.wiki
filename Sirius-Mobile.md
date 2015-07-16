@@ -11,5 +11,3 @@ To modify the mobile app, you must have the thrift compiler installed on your ma
 
 The app can be modified by changing the index.html and javascript files under the source/www/ folder.  Use the ``` cordova build <platform> ``` command when in the source folder to build the native app. 
 
-
-Written by Tim Wurman
